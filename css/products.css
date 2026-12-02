@@ -1,0 +1,334 @@
+.products-page {
+    background: var(--color-pink-light);
+}
+
+.products-page .products-hero {
+    position: relative;
+    display: flex;
+    min-height: 531px;
+    align-items: center;
+    overflow: hidden;
+    background: #f2f0e5;
+}
+
+.products-page .hero-image {
+    position: absolute;
+    inset: 0;
+}
+
+.products-page .hero-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.products-page .hero-content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    padding: 96px clamp(32px, 8.3vw, 120px) 48px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    color: var(--color-muted);
+}
+
+.products-page .hero-content h1 {
+    width: min(776px, 100%);
+    margin: 0 0 16px;
+    align-self: center;
+    color: #8e4d63;
+    font-family: "Instrument Sans", sans-serif;
+    font-size: clamp(2rem, 3.2vw, 2.75rem);
+    font-weight: 600;
+    line-height: 1.25;
+    text-align: center;
+}
+
+.products-page .hero-content p {
+    max-width: 293px;
+    margin: 0 0 14px;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.products-page .hero-content .hero-tagline {
+    margin-top: 20px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+}
+
+.products-page .btn {
+    display: inline-flex;
+    min-width: 150px;
+    min-height: 48px;
+    margin-top: 8px;
+    padding: 12px 24px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 26px;
+    color: #fff;
+    background: #8e4d63;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.products-page .btn:hover {
+    transform: translateY(-1px);
+    background: var(--color-burgundy);
+}
+
+.products-page .btn:focus-visible {
+    outline: 3px solid #e52c36;
+    outline-offset: 3px;
+}
+
+.products-page .features {
+    display: grid;
+    min-height: 74px;
+    padding: 14px clamp(24px, 7vw, 100px);
+    align-items: center;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    color: #fff;
+    background: var(--color-muted);
+}
+
+.products-page .feature-item {
+    text-align: center;
+}
+
+.products-page .feature-text h3,
+.products-page .feature-text p {
+    margin: 0;
+    font-family: "Instrument Sans", sans-serif;
+    font-size: 0.9rem;
+    font-weight: 400;
+    line-height: 1.35;
+}
+
+.products-page .feature-text p {
+    font-size: 0.82rem;
+}
+
+.products-page .best-sellers,
+.products-page .other-products {
+    padding: 48px clamp(24px, 5vw, 72px);
+    background: var(--color-pink-light);
+}
+
+.products-page .best-sellers h2,
+.products-page .other-products h2 {
+    max-width: 1280px;
+    margin: 0 auto 24px;
+    color: var(--color-burgundy);
+    font-family: "Karma", serif;
+    font-size: 1.75rem;
+    font-weight: 500;
+}
+
+.products-page .product-grid {
+    display: grid;
+    max-width: 1108px;
+    margin: 0 auto;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.products-page .best-sellers .product-grid {
+    max-width: 826px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.products-page .product-card {
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 14px;
+    color: #fff;
+    background: var(--color-muted);
+    box-shadow: 0 3px 6px rgba(74, 38, 50, 0.2);
+}
+
+.products-page .product-image {
+    aspect-ratio: 1.08;
+    overflow: hidden;
+    background: #f4ede4;
+}
+
+.products-page .product-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.products-page .product-info {
+    min-height: 105px;
+    padding: 12px;
+    font-family: "Instrument Sans", sans-serif;
+}
+
+.products-page .product-info h3 {
+    margin: 0 0 6px;
+    font-size: 0.9rem;
+    font-weight: 400;
+    line-height: 1.35;
+}
+
+.products-page .stars {
+    margin-bottom: 8px;
+    font-size: 0.85rem;
+    letter-spacing: 0.08em;
+}
+
+.products-page .product-info .price {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+@media (max-width: 900px) {
+    .products-page .products-hero {
+        min-height: 380px;
+    }
+
+    .products-page .hero-content {
+        width: min(60%, 500px);
+        padding: 40px 32px;
+        align-items: flex-start;
+    }
+
+    .products-page .hero-content h1 {
+        align-self: flex-start;
+        text-align: left;
+    }
+
+    .products-page .features {
+        padding-right: 32px;
+        padding-left: 32px;
+    }
+
+    .products-page .best-sellers,
+    .products-page .other-products {
+        padding: 36px 32px;
+    }
+
+    .products-page .product-grid {
+        gap: 14px;
+    }
+
+    .products-page .product-image {
+        aspect-ratio: 0.96;
+    }
+}
+
+@media (max-width: 600px) {
+    .products-page .products-hero {
+        min-height: 0;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .products-page .hero-content {
+        width: 100%;
+        padding: 24px;
+    }
+
+    .products-page .hero-content h1 {
+        margin-bottom: 12px;
+        font-size: 1.75rem;
+        line-height: 1.3;
+        text-align: left;
+    }
+
+    .products-page .hero-content p {
+        margin-bottom: 10px;
+        font-size: 0.95rem;
+    }
+
+    .products-page .hero-content .hero-tagline {
+        margin-top: 14px;
+        font-size: 0.72rem;
+    }
+
+    .products-page .btn {
+        min-width: 150px;
+        min-height: 44px;
+        margin-top: 4px;
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+
+    .products-page .hero-image {
+        position: relative;
+        inset: auto;
+        width: 100%;
+        height: 152px;
+    }
+
+    .products-page .features {
+        display: flex;
+        min-height: 0;
+        padding: 20px 24px;
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .products-page .feature-text h3,
+    .products-page .feature-text p {
+        font-size: 0.85rem;
+    }
+
+    .products-page .best-sellers,
+    .products-page .other-products {
+        padding: 36px 24px;
+    }
+
+    .products-page .best-sellers h2,
+    .products-page .other-products h2 {
+        margin-bottom: 20px;
+        font-size: 1.4rem;
+    }
+
+    .products-page .product-grid,
+    .products-page .best-sellers .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .products-page .product-card {
+        border-radius: 14px;
+    }
+
+    .products-page .product-image {
+        aspect-ratio: 0.96;
+    }
+
+    .products-page .product-info {
+        min-height: 90px;
+        padding: 10px;
+    }
+
+    .products-page .product-info h3 {
+        margin-bottom: 5px;
+        font-size: 0.75rem;
+    }
+
+    .products-page .stars {
+        margin-bottom: 5px;
+        font-size: 0.7rem;
+    }
+
+    .products-page .product-info .price {
+        font-size: 0.8rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .products-page .btn {
+        transition: none;
+    }
+}

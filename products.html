@@ -6,7 +6,7 @@
     <title>Products | WenHeina Skin Care and Wellness Spa</title>
     
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Inter:wght@400;500&family=Karma:wght@400;500;600;700&family=Yellowtail&display=swap" rel="stylesheet">
     
     <!-- General styles -->
     <link rel="stylesheet" href="css/style.css">
@@ -14,7 +14,7 @@
     <!-- Products page specific styles -->
     <link rel="stylesheet" href="css/products.css">
 </head>
-<body>
+<body class="site-page products-page">
 
         
   
@@ -22,9 +22,8 @@
 
     <div class="top-bar">
         <div class="top-bar-content">
-            <span>📞 +63907 020 8520</span>
-            <span>📞 (042) 717-0837</span>
-            <span>📍 GOMEZ CORNER OSMEÑA ST., LUCENA CITY</span>
+            <span>+63907 020 8520&nbsp; • &nbsp;(042) 717-0837</span>
+            <span>GOMEZ CORNER OSMEÑA ST., LUCENA CITY</span>
         </div>
     </div>
 
@@ -34,13 +33,16 @@
 
     <header class="navbar">
         <div class="logo-container">
-            <img src="images/logo-icon.png" alt="Logo Icon" class="logo-icon">
+            <picture class="logo-mark">
+                <source media="(min-width: 901px)" srcset="images/logo-icon-desktop.png">
+                <img src="images/logo-icon.png" alt="WenHeina Logo" class="logo-icon">
+            </picture>
             <span class="logo-text">WenHeina Skin Care and Wellness Spa</span>
         </div>
         <nav>
             <a href="index.html">Home</a>
             <a href="products.html" class="active">Products</a>
-            <a href="contact.html">Contacts</a>
+            <a href="contacts.html">Contacts</a>
         </nav>
     </header>
 
@@ -56,7 +58,7 @@
             <a href="#best-sellers" class="btn">SHOP NOW</a>
         </div>
         <div class="hero-image">
-            <img src="images/products-hero.jpg" alt="Skincare Products">
+            <img src="images/products-hero.png" alt="Skincare Products">
         </div>
     </section>
 
@@ -66,27 +68,18 @@
 
     <section class="features">
         <div class="feature-item">
-            <div class="feature-icon">
-                <img src="images/icon-returns.png" alt="Returns Icon">
-            </div>
             <div class="feature-text">
                 <h3>30-Day Returns</h3>
                 <p>Love it or return it</p>
             </div>
         </div>
         <div class="feature-item">
-            <div class="feature-icon">
-                <img src="images/icon-organic.png" alt="Organic Icon">
-            </div>
             <div class="feature-text">
                 <h3>Safe to skin</h3>
                 <p>100% organic ingredients</p>
             </div>
         </div>
         <div class="feature-item">
-            <div class="feature-icon">
-                <img src="images/icon-care.png" alt="Care Icon">
-            </div>
             <div class="feature-text">
                 <h3>Everything you need</h3>
                 <p>for your best skin and hair</p>
@@ -104,7 +97,7 @@
             <!-- Product 1 -->
             <div class="product-card">
                 <div class="product-image">
-                    <img src="images/vitamin-c-serum.jpg" alt="Vitamin C Face Serum">
+                    <img src="images/best-seller-serum.png" alt="Vitamin C Face Serum">
                 </div>
                 <div class="product-info">
                     <h3>Vitamin C Face Serum</h3>
@@ -116,7 +109,7 @@
             <!-- Product 2 -->
             <div class="product-card">
                 <div class="product-image">
-                    <img src="images/vitamin-c-body-oil.jpg" alt="Vitamin C Body Oil">
+                    <img src="images/best-seller-body-oil.png" alt="Vitamin C Body Oil">
                 </div>
                 <div class="product-info">
                     <h3>Vitamin C Body Oil</h3>
@@ -128,7 +121,7 @@
             <!-- Product 3 -->
             <div class="product-card">
                 <div class="product-image">
-                    <img src="images/sleeping-night-oil.jpg" alt="Sleeping Night Oil">
+                    <img src="images/best-seller-night-oil.png" alt="Sleeping Night Oil">
                 </div>
                 <div class="product-info">
                     <h3>Sleeping Night Oil</h3>
@@ -150,7 +143,7 @@
             <!-- Product 1 -->
             <div class="product-card">
                 <div class="product-image">
-                    <img src="images/product1.jpg" alt="Vitamin C Face Serum">
+                    <img src="images/product-01.png" alt="Vitamin C Face Serum">
                 </div>
                 <div class="product-info">
                     <h3>Vitamin C Face Serum</h3>
@@ -162,7 +155,7 @@
             <!-- Product 2 -->
             <div class="product-card">
                 <div class="product-image">
-                    <img src="images/product2.jpg" alt="Vitamin C Face Serum">
+                    <img src="images/product-02.png" alt="Vitamin C Face Serum">
                 </div>
                 <div class="product-info">
                     <h3>Vitamin C Face Serum</h3>
@@ -174,7 +167,7 @@
             <!-- Product 3 -->
             <div class="product-card">
                 <div class="product-image">
-                    <img src="images/product3.jpg" alt="Vitamin C Face Serum">
+                    <img src="images/product-03.png" alt="Vitamin C Face Serum">
                 </div>
                 <div class="product-info">
                     <h3>Vitamin C Face Serum</h3>
@@ -186,7 +179,7 @@
             <!-- Product 4 -->
             <div class="product-card">
                 <div class="product-image">
-                    <img src="images/product4.jpg" alt="Vitamin C Face Serum">
+                    <img src="images/product-04.png" alt="Vitamin C Face Serum">
                 </div>
                 <div class="product-info">
                     <h3>Vitamin C Face Serum</h3>
@@ -198,7 +191,7 @@
             <!-- Product 5 -->
             <div class="product-card">
                 <div class="product-image">
-                    <img src="images/product5.jpg" alt="Vitamin C Face Serum">
+                    <img src="images/product-05.png" alt="Vitamin C Face Serum">
                 </div>
                 <div class="product-info">
                     <h3>Vitamin C Face Serum</h3>
@@ -210,7 +203,7 @@
             <!-- Product 6 -->
             <div class="product-card">
                 <div class="product-image">
-                    <img src="images/product6.jpg" alt="Vitamin C Face Serum">
+                    <img src="images/product-06.png" alt="Vitamin C Face Serum">
                 </div>
                 <div class="product-info">
                     <h3>Vitamin C Face Serum</h3>
@@ -222,7 +215,7 @@
             <!-- Product 7 -->
             <div class="product-card">
                 <div class="product-image">
-                    <img src="images/product7.jpg" alt="Vitamin C Face Serum">
+                    <img src="images/product-07.png" alt="Vitamin C Face Serum">
                 </div>
                 <div class="product-info">
                     <h3>Vitamin C Face Serum</h3>
@@ -234,7 +227,7 @@
             <!-- Product 8 -->
             <div class="product-card">
                 <div class="product-image">
-                    <img src="images/product8.jpg" alt="Vitamin C Face Serum">
+                    <img src="images/product-08.png" alt="Vitamin C Face Serum">
                 </div>
                 <div class="product-info">
                     <h3>Vitamin C Face Serum</h3>

@@ -1,0 +1,180 @@
+.services-dialog:not([open]) {
+    display: none;
+}
+
+.services-dialog[open] {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 40px 24px;
+    align-items: center;
+    justify-content: center;
+    overflow: auto;
+    border: 0;
+    color: #4a2632;
+    background: transparent;
+}
+
+.services-dialog::backdrop {
+    background: rgba(241, 193, 207, 0.5);
+}
+
+.services-dialog .modal-card {
+    position: relative;
+    width: min(100%, 1164px);
+    max-height: calc(100vh - 80px);
+    padding: 48px 45px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    background: linear-gradient(195deg, #ebdcd5 23%, #fffcf7 36%);
+}
+
+.services-dialog .close-btn {
+    position: absolute;
+    top: 10px;
+    right: 14px;
+    display: grid;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    place-items: center;
+    border: 0;
+    border-radius: 50%;
+    color: #8e4d63;
+    background: transparent;
+    font-family: "Inter", sans-serif;
+    font-size: 1.75rem;
+    line-height: 1;
+    transition: background-color 160ms ease;
+    cursor: pointer;
+}
+
+.services-dialog .close-btn:hover {
+    background: rgba(142, 77, 99, 0.1);
+}
+
+.services-dialog .close-btn:focus-visible {
+    outline: 3px solid #ff8bbb;
+    outline-offset: 3px;
+}
+
+.services-dialog .modal-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 72px;
+}
+
+.services-dialog .modal-left,
+.services-dialog .modal-right {
+    min-width: 0;
+}
+
+.services-dialog .treatment-section + .treatment-section {
+    margin-top: 32px;
+}
+
+.services-dialog .section-title {
+    margin: 0 0 12px;
+    color: #4a2632;
+    font-family: "Instrument Sans", sans-serif;
+    font-size: 2rem;
+    font-weight: 400;
+    line-height: 1.35;
+}
+
+.services-dialog .service-list {
+    display: grid;
+}
+
+.services-dialog .service-item {
+    display: grid;
+    min-height: 64px;
+    padding: 12px 0;
+    align-items: center;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px;
+    border-bottom: 1px solid #e5b8c2;
+    color: #8e4d63;
+    font-family: "Inter", sans-serif;
+    font-size: 1.125rem;
+    line-height: 1.45;
+}
+
+.services-dialog .service-name,
+.services-dialog .service-price {
+    min-width: 0;
+}
+
+.services-dialog .service-price {
+    font-weight: 700;
+    text-align: right;
+}
+
+@media (max-width: 900px) {
+    .services-dialog .modal-card {
+        padding: 48px 24px 24px;
+        background: #fcf7f2;
+    }
+
+    .services-dialog .modal-grid {
+        gap: 32px;
+    }
+
+    .services-dialog .section-title {
+        font-size: 1.625rem;
+    }
+
+    .services-dialog .service-item {
+        min-height: 52px;
+        font-size: 0.9375rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .services-dialog[open] {
+        padding: 40px 24px;
+        align-items: flex-start;
+    }
+
+    .services-dialog .modal-card {
+        padding: 48px 20px 20px;
+    }
+
+    .services-dialog .close-btn {
+        top: 10px;
+        right: 14px;
+    }
+
+    .services-dialog .modal-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 32px;
+    }
+
+    .services-dialog .section-title {
+        margin-bottom: 12px;
+        font-size: 1.625rem;
+    }
+
+    .services-dialog .service-item {
+        min-height: 44px;
+        padding: 9px 0;
+        font-size: 0.9375rem;
+    }
+
+    .services-dialog .service-price {
+        font-size: 0.875rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .services-dialog .close-btn {
+        transition: none;
+    }
+}

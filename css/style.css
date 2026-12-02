@@ -1,0 +1,213 @@
+body.site-page {
+    color-scheme: light;
+    --color-ink: #4a2632;
+    --color-muted: #76505c;
+    --color-burgundy: #4a2632;
+    --color-pink: #ffd5e1;
+    --color-pink-light: #f8e0e8;
+    --color-pink-accent: #ff8bbb;
+    --color-pink-line: #ffb2c2;
+    min-width: 320px;
+    margin: 0;
+    color: var(--color-ink);
+    background: var(--color-pink-light);
+    font-family: "Karma", serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+.site-page,
+.site-page * {
+    box-sizing: border-box;
+}
+
+.site-page a {
+    color: inherit;
+}
+
+.site-page .top-bar {
+    min-height: 26px;
+    padding: 3px 24px;
+    color: #fff;
+    background: var(--color-burgundy);
+    font-size: 0.7rem;
+    line-height: 1.4;
+}
+
+.site-page .top-bar-content {
+    display: flex;
+    max-width: 1440px;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: space-around;
+    gap: 8px 24px;
+    text-align: center;
+}
+
+.site-page .navbar {
+    display: flex;
+    width: 100%;
+    min-height: 145px;
+    margin: 0 auto;
+    padding: 20px clamp(24px, 4.2vw, 61px);
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    background: var(--color-pink);
+}
+
+.site-page .logo-container {
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    gap: 12px;
+}
+
+.site-page .logo-mark {
+    display: block;
+    width: 75px;
+    height: 94px;
+    flex: 0 0 auto;
+}
+
+.site-page .logo-icon {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.site-page .logo-text {
+    color: #e52c36;
+    font-family: "Yellowtail", cursive;
+    font-size: clamp(1.25rem, 2.25vw, 2rem);
+    line-height: 1.2;
+}
+
+.site-page .navbar nav {
+    display: flex;
+    align-self: stretch;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    font-family: "Inter", sans-serif;
+}
+
+.site-page .navbar nav a {
+    display: flex;
+    min-height: 48px;
+    padding: 0 14px;
+    align-items: center;
+    border-bottom: 2px solid transparent;
+    color: var(--color-ink);
+    font-size: 1rem;
+    text-decoration: none;
+    transition: border-color 160ms ease, color 160ms ease;
+}
+
+.site-page .navbar nav a:hover,
+.site-page .navbar nav a.active {
+    border-bottom-color: var(--color-ink);
+}
+
+.site-page .navbar nav a:focus-visible,
+.site-page .contact-card a:focus-visible {
+    outline: 3px solid var(--color-pink-accent);
+    outline-offset: 3px;
+}
+
+.site-page footer {
+    min-height: 88px;
+    padding: 30px 20px;
+    color: #fff;
+    background: var(--color-burgundy);
+    font-size: 0.85rem;
+    text-align: center;
+}
+
+.site-page footer p {
+    margin: 0;
+}
+
+@media (max-width: 900px) {
+    .site-page .top-bar {
+        display: flex;
+        min-height: 47px;
+        padding: 6px 8px;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.65rem;
+    }
+
+    .site-page .top-bar-content {
+        flex-direction: column;
+        gap: 1px;
+        line-height: 1.35;
+    }
+
+    .site-page .navbar {
+        min-height: 0;
+        padding: 8px 28px 0;
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .site-page .logo-container {
+        width: 100%;
+        min-height: 75px;
+        justify-content: flex-start;
+    }
+
+    .site-page .logo-mark {
+        width: 44px;
+        height: 55px;
+    }
+
+    .site-page .logo-text {
+        font-size: clamp(1.3rem, 3.8vw, 1.8rem);
+    }
+
+    .site-page .navbar nav {
+        width: calc(100% + 56px);
+        margin: 0 -28px;
+        gap: 0;
+    }
+
+    .site-page .navbar nav a {
+        min-width: 0;
+        min-height: 46px;
+        padding: 0 8px;
+        flex: 1;
+        justify-content: center;
+        font-size: 0.95rem;
+    }
+
+    .site-page footer {
+        min-height: 88px;
+    }
+}
+
+@media (max-width: 480px) {
+    .site-page .navbar {
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+
+    .site-page .navbar nav {
+        width: calc(100% + 40px);
+        margin-right: -20px;
+        margin-left: -20px;
+    }
+
+    .site-page .logo-text {
+        font-size: clamp(0.9rem, 4.7vw, 1.3rem);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .site-page *,
+    .site-page *::before,
+    .site-page *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}

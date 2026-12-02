@@ -5,19 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>WenHeina Skin Care and Wellness Spa</title>
     
-    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Josefin+Sans:wght@400;500;600;700&family=Karma:wght@400;500;600;700&family=Playfair+Display:wght@400;700&family=Yellowtail&display=swap" rel="stylesheet">
     
     <!-- External CSS Files -->
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet" href="css/services.css">
 </head>
-<body>
+<body class="site-page home-page">
 
     <!-- TOP NAV BAR -->
     <div class="top-bar">
         <div class="top-bar-content">
-            <span>+63907 020 8520</span>
-            <span>(042) 717-0837</span>
+            <span>+63907 020 8520&nbsp; • &nbsp;(042) 717-0837</span>
             <span>GOMEZ CORNER OSMEÑA ST., LUCENA CITY</span>
         </div>
     </div>
@@ -25,14 +25,16 @@
     <!-- NAV BAR -->
     <header class="navbar">
         <div class="logo-container">
-            <!-- Palitan ang src ng actual logo icon mo -->
-            <img src="images/logo-icon.png" alt="WenHeina Logo" class="logo-icon">
+            <picture class="logo-mark">
+                <source media="(min-width: 901px)" srcset="images/logo-icon-desktop.png">
+                <img src="images/logo-icon.png" alt="WenHeina Logo" class="logo-icon">
+            </picture>
             <span class="logo-text">WenHeina Skin Care and Wellness Spa</span>
         </div>
         <nav>
             <a href="index.html" class="active">Home</a>
             <a href="products.html">Products</a>
-            <a href="contact.html">Contacts</a>
+            <a href="contacts.html">Contacts</a>
         </nav>
     </header>
 
@@ -41,7 +43,6 @@
          ============================================ -->
     <div class="marquee-banner">
         <div class="marquee-content">
-            <span>| Premium Quality Hair Treatment | Luxurious Salon Experience |</span>
             <span>| Premium Quality Hair Treatment | Luxurious Salon Experience |</span>
         </div>
     </div>
@@ -57,7 +58,7 @@
             <a href="#book" class="btn">Book now</a>
         </div>
         <div class="hero-image">
-            <img src="images/hero-model.jpg" alt="Beautiful Woman">
+            <img src="images/home-hero-portrait.png" alt="Beautiful Woman">
         </div>
     </section>
 
@@ -78,7 +79,7 @@
             <!-- Service Card 1 -->
             <div class="service-card">
                 <div class="card-img">
-                    <img src="images/haircut.jpg" alt="Haircut">
+                    <img src="images/service-haircut.png" alt="Haircut">
                 </div>
                 <div class="card-text">
                     <h3>Haircut</h3>
@@ -90,7 +91,7 @@
             <!-- Service Card 2 -->
             <div class="service-card">
                 <div class="card-img">
-                    <img src="images/facial.jpg" alt="Facial">
+                    <img src="images/service-facial.png" alt="Facial">
                 </div>
                 <div class="card-text">
                     <h3>Facial</h3>
@@ -102,7 +103,7 @@
             <!-- Service Card 3 -->
             <div class="service-card">
                 <div class="card-img">
-                    <img src="images/massage.jpg" alt="Massage">
+                    <img src="images/service-massage.png" alt="Massage">
                 </div>
                 <div class="card-text">
                     <h3>Massage</h3>
@@ -114,7 +115,7 @@
             <!-- Service Card 4 -->
             <div class="service-card">
                 <div class="card-img">
-                    <img src="images/manicure.jpg" alt="Manicure">
+                    <img src="images/service-manicure.png" alt="Manicure">
                 </div>
                 <div class="card-text">
                     <h3>Manicure</h3>
@@ -124,7 +125,7 @@
             </div>
         </div>
 
-        <a href="services.html" class="btn-link">Discover our other services &rarr;</a>
+        <a href="services.html" class="btn-link" data-open-services>Discover our other services &rarr;</a>
     </section>
 
         
@@ -141,17 +142,17 @@
         <div class="work-grid">
             <!-- Top Row: 2 Large Images -->
             <div class="work-item large">
-                <img src="images/work1.jpg" alt="Hair styling">
+                <img src="images/work-gallery-1.png" alt="Hair styling">
             </div>
             <div class="work-item large">
-                <img src="images/work2.jpg" alt="Salon interior">
+                <img src="images/work-gallery-2.png" alt="Salon interior">
             </div>
             <!-- Bottom Row: 1 Wide, 1 Tall -->
             <div class="work-item wide">
-                <img src="images/work3.jpg" alt="Salon services">
+                <img src="images/work-gallery-3.png" alt="Salon services">
             </div>
             <div class="work-item tall">
-                <img src="images/work4.jpg" alt="Hair treatment">
+                <img src="images/work-gallery-4.png" alt="Hair treatment">
             </div>
         </div>
     </section>
@@ -172,7 +173,7 @@
                 <p>At WenHeina Salon, we believe that beauty is not only about appearance but also about confidence, self-expression, and personal well-being. Our services are designed to provide clients with a relaxing experience while meeting their individual beauty needs. We strive to combine creativity, quality service, and attention to detail in every appointment.</p>
             </div>
             <div class="about-image">
-                <img src="images/salon-exterior.jpg" alt="WenHeina Salon Exterior">
+                <img src="images/salon-storefront.png" alt="WenHeina Salon Exterior">
             </div>
         </div>
     </section>
@@ -188,12 +189,12 @@
             <!-- Top Row: 2 Members -->
             <div class="team-row">
                 <div class="team-member">
-                    <img src="images/heidi.jpg" alt="Heidi Abeja">
+                    <img src="images/team-heidi.png" alt="Heidi Abeja">
                     <h3>Heidi Abeja</h3>
                     <p>Owner</p>
                 </div>
                 <div class="team-member">
-                    <img src="images/edna.jpg" alt="Edna Buitizon">
+                    <img src="images/team-edna.png" alt="Edna Buitizon">
                     <h3>Edna "Eds" Buitizon</h3>
                     <p>Owner/ Manager<br>Facialist</p>
                 </div>
@@ -202,17 +203,17 @@
             <!-- Bottom Row: 3 Members -->
             <div class="team-row">
                 <div class="team-member">
-                    <img src="images/edvenser.jpg" alt="Edvenser Arenal">
+                    <img src="images/team-edvenser.png" alt="Edvenser Arenal">
                     <h3>Edvenser "Edz" Montejo Arenal</h3>
                     <p>Hairstylist</p>
                 </div>
                 <div class="team-member">
-                    <img src="images/michelle.jpg" alt="Michelle Navarro">
+                    <img src="images/team-michelle.png" alt="Michelle Navarro">
                     <h3>Michelle "Mich" Navarro</h3>
                     <p>Manicurist</p>
                 </div>
                 <div class="team-member">
-                    <img src="images/jessa.jpg" alt="Jessa Sartin">
+                    <img src="images/team-jessa.png" alt="Jessa Sartin">
                     <h3>Jessa Sartin</h3>
                     <p>Manicurist</p>
                 </div>
@@ -227,5 +228,51 @@
         <p>&copy; 2026 WenHeina Skin Care and Wellness Spa. All rights reserved.</p>
     </footer>
 
+    <dialog class="services-dialog" id="services-dialog" aria-label="Services and pricing">
+        <div class="modal-card">
+            <button class="close-btn" type="button" aria-label="Close services">&times;</button>
+            <div class="modal-grid">
+                <div class="modal-left">
+                    <section class="treatment-section">
+                        <h2 class="section-title">Hair Treatments</h2>
+                        <div class="service-list">
+                            <div class="service-item"><span class="service-name">Haircut (Men &amp; Women)</span><span class="service-price">₱250</span></div>
+                            <div class="service-item"><span class="service-name">Rebond</span><span class="service-price">₱1000 - ₱1500</span></div>
+                            <div class="service-item"><span class="service-name">Two Toned Color</span><span class="service-price">₱2500</span></div>
+                            <div class="service-item"><span class="service-name">Keratin Treatment</span><span class="service-price">₱1000</span></div>
+                        </div>
+                    </section>
+                    <section class="treatment-section">
+                        <h2 class="section-title">Nails Treatments</h2>
+                        <div class="service-list">
+                            <div class="service-item"><span class="service-name">Manicure</span><span class="service-price">₱120</span></div>
+                            <div class="service-item"><span class="service-name">Pedicure</span><span class="service-price">₱150</span></div>
+                            <div class="service-item"><span class="service-name">Manicure Pedicure with Foot Spa</span><span class="service-price">₱400</span></div>
+                            <div class="service-item"><span class="service-name">Gel Polish</span><span class="service-price">₱300</span></div>
+                        </div>
+                    </section>
+                </div>
+                <div class="modal-right">
+                    <section class="treatment-section">
+                        <h2 class="section-title">Face &amp; Body Treatments</h2>
+                        <div class="service-list">
+                            <div class="service-item"><span class="service-name">Basic Facial</span><span class="service-price">₱350</span></div>
+                            <div class="service-item"><span class="service-name">Diamond Peel</span><span class="service-price">₱400</span></div>
+                            <div class="service-item"><span class="service-name">Photo Dynamic Therapy</span><span class="service-price">₱500</span></div>
+                            <div class="service-item"><span class="service-name">Carbon Laser</span><span class="service-price">₱1000</span></div>
+                            <div class="service-item"><span class="service-name">Under Arm Wax</span><span class="service-price">₱200</span></div>
+                            <div class="service-item"><span class="service-name">Brazilian Wax</span><span class="service-price">₱600</span></div>
+                            <div class="service-item"><span class="service-name">Whole Body Scrub</span><span class="service-price">₱800</span></div>
+                            <div class="service-item"><span class="service-name">Leg Wax</span><span class="service-price">₱350</span></div>
+                            <div class="service-item"><span class="service-name">Warts Removal</span><span class="service-price">Starts at ₱1000</span></div>
+                            <div class="service-item"><span class="service-name">Eyelashes Trim</span><span class="service-price">₱350</span></div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </dialog>
+
+    <script src="js/modal.js" defer></script>
 </body>
 </html>
