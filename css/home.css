@@ -556,42 +556,26 @@
 /* Services card effects to */
 
 .home-page .service-card {
-    transition: 
-        transform 0.35s ease,
-        box-shadow 0.35s ease;
-    box-shadow: 0 4px 12px rgba(74, 38, 50, 0.08);
+    position: relative;
+    transition: transform 0.35s ease;
+    border: 2px solid transparent;
+}
+
+.home-page .service-card::before {
+    content: '';
+    position: absolute;
+    inset: -2px;
+    border-radius: 24px;
+    background: linear-gradient(135deg, #ff8bbb, #ffd5e1, #ff8bbb);
+    z-index: -1;
+    opacity: 0;
+    transition: opacity 0.4s ease;
 }
 
 .home-page .service-card:hover {
-    transform: translateY(-8px);
-    box-shadow: 
-        0 12px 28px rgba(74, 38, 50, 0.15),
-        0 0 20px rgba(255, 139, 187, 0.25);
+    transform: translateY(-6px);
 }
 
-.home-page .card-img img {
-    transition: transform 0.5s ease;
-}
-
-.home-page .service-card:hover .card-img img {
-    transform: scale(1.08);
-}
-
-.home-page .card-text h3 {
-    transition: color 0.3s ease, transform 0.3s ease;
-}
-
-.home-page .service-card:hover .card-text h3 {
-    color: #d42e74;  
-    transform: translateX(4px);  
-}
-
-.home-page .price {
-    transition: transform 0.3s ease, color 0.3s ease;
-    display: inline-block;
-}
-
-.home-page .service-card:hover .price {
-    transform: scale(1.1);
-    color: #d42e74;
+.home-page .service-card:hover::before {
+    opacity: 1;  /* Lumilitaw ang glowing border */
 }
