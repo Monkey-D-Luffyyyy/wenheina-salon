@@ -375,14 +375,15 @@
 
 @media (max-width: 600px) {
     .home-page .marquee-banner {
-        min-height: 34px;
+        min-height: 44px;
         padding: 8px 12px;
-        font-size: 0.78rem;
     }
-
     .home-page .marquee-content {
-        font-size: 0.68rem;
-        white-space: nowrap;
+        animation: marquee-loop 15s linear infinite; 
+    }
+    .home-page .marquee-content span {
+        font-size: 1.1rem;
+        padding: 0 12px;
     }
 
     .home-page .hero {
