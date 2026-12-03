@@ -1,18 +1,41 @@
 .home-page .marquee-banner {
-    display: flex;
+    overflow: hidden;
     min-height: 48px;
     padding: 10px 24px;
+    display: flex;
     align-items: center;
-    justify-content: center;
-    color: var(--color-burgundy);
     background: #ff96b4;
-    text-align: center;
+    color: var(--color-burgundy);
 }
 
 .home-page .marquee-content {
-    max-width: 1440px;
-    font-size: 0.95rem;
+    display: flex;
+    flex-shrink: 0;
+    gap: 0;
+    white-space: nowrap;
+    animation: marquee-loop 20s linear infinite;
+}
+
+.home-page .marquee-content span {
+    display: inline-block;
+    padding: 0 20px;
+    font-size: 1.5rem;
     line-height: 1.4;
+    font-weight: 500;
+}
+
+/* Continuous loop animation */
+@keyframes marquee-loop {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.home-page .marquee-content:hover {
+    animation-play-state: paused;
 }
 
 .home-page .hero {
