@@ -1,6 +1,7 @@
-.services-dialog:not([open]) {
-    display: none;
-}
+/* ============================================
+   SERVICES MODAL — PREMIUM / "BONGGA" EDITION
+   ============================================ */
+.services-dialog:not([open]) { display: none; }
 
 .services-dialog[open] {
     position: fixed;
@@ -21,160 +22,269 @@
     background: transparent;
 }
 
+/* Blurred, tinted backdrop */
 .services-dialog::backdrop {
-    background: rgba(241, 193, 207, 0.5);
+    background: rgba(74, 38, 50, 0.45);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
 }
 
+/* The card */
 .services-dialog .modal-card {
     position: relative;
     width: min(100%, 1164px);
     max-height: calc(100vh - 80px);
-    padding: 48px 45px;
+    padding: 56px 48px 40px;
     overflow-y: auto;
     overscroll-behavior: contain;
-    background: linear-gradient(195deg, #ebdcd5 23%, #fffcf7 36%);
+    border-radius: 28px;
+    border: 1px solid rgba(255, 139, 187, 0.35);
+    background: linear-gradient(160deg, #ffffff 0%, #fff6f9 55%, #fdeef3 100%);
+    box-shadow:
+        0 30px 70px rgba(74, 38, 50, 0.35),
+        0 0 0 6px rgba(255, 255, 255, 0.4);
+    animation: modal-pop 0.45s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
+/* Rose-gold accent bar sa itaas */
+.services-dialog .modal-card::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 6px;
+    border-radius: 28px 28px 0 0;
+    background: linear-gradient(90deg, #e52c36, #ff8bbb, #c9a86a, #ff8bbb, #e52c36);
+}
+
+/* Soft glow sa upper-right corner */
+.services-dialog .modal-card::after {
+    content: "";
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 240px; height: 240px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255, 139, 187, 0.35), transparent 70%);
+    pointer-events: none;
+}
+
+@keyframes modal-pop {
+    from { opacity: 0; transform: translateY(24px) scale(0.96); }
+    to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* Custom scrollbar */
+.services-dialog .modal-card::-webkit-scrollbar { width: 10px; }
+.services-dialog .modal-card::-webkit-scrollbar-track { background: transparent; }
+.services-dialog .modal-card::-webkit-scrollbar-thumb {
+    background: linear-gradient(#ff8bbb, #8e4d63);
+    border-radius: 10px;
+}
+
+/* ---- Close button ---- */
 .services-dialog .close-btn {
     position: absolute;
-    top: 10px;
-    right: 14px;
+    top: 18px; right: 20px;
+    z-index: 5;
     display: grid;
-    width: 36px;
-    height: 36px;
+    width: 42px; height: 42px;
     padding: 0;
     place-items: center;
-    border: 0;
+    border: 1px solid rgba(142, 77, 99, 0.25);
     border-radius: 50%;
     color: #8e4d63;
-    background: transparent;
+    background: rgba(255, 255, 255, 0.7);
     font-family: "Inter", sans-serif;
-    font-size: 1.75rem;
+    font-size: 1.6rem;
     line-height: 1;
-    transition: background-color 160ms ease;
     cursor: pointer;
+    transition: all 0.25s ease;
 }
-
 .services-dialog .close-btn:hover {
-    background: rgba(142, 77, 99, 0.1);
+    background: #e52c36;
+    color: #fff;
+    transform: rotate(90deg);
+    border-color: #e52c36;
 }
-
 .services-dialog .close-btn:focus-visible {
     outline: 3px solid #ff8bbb;
     outline-offset: 3px;
 }
 
+/* ---- Fancy header ---- */
+.services-dialog .modal-header {
+    margin-bottom: 36px;
+    text-align: center;
+}
+.services-dialog .modal-brand {
+    display: block;
+    color: #e52c36;
+    font-family: "Yellowtail", cursive;
+    font-size: clamp(2.2rem, 4vw, 3rem);
+    line-height: 1;
+}
+.services-dialog .modal-subtitle {
+    margin: 6px 0 14px;
+    color: #8e4d63;
+    font-family: "Inter", sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+}
+.services-dialog .header-line {
+    display: block;
+    width: 120px;
+    height: 2px;
+    margin: 0 auto;
+    background: linear-gradient(90deg, transparent, #ff8bbb, #c9a86a, #ff8bbb, transparent);
+}
+
+/* ---- Two-column grid ---- */
 .services-dialog .modal-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     align-items: start;
-    gap: 72px;
+    gap: 56px;
 }
-
 .services-dialog .modal-left,
-.services-dialog .modal-right {
-    min-width: 0;
-}
+.services-dialog .modal-right { min-width: 0; }
 
-.services-dialog .treatment-section + .treatment-section {
-    margin-top: 32px;
-}
+.services-dialog .treatment-section + .treatment-section { margin-top: 34px; }
 
-.services-dialog .section-title {
-    margin: 0 0 12px;
-    color: #4a2632;
-    font-family: "Instrument Sans", sans-serif;
-    font-size: 2rem;
-    font-weight: 400;
-    line-height: 1.35;
+/* ---- Category header with icon ---- */
+.services-dialog .category-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 16px;
 }
-
-.services-dialog .service-list {
+.services-dialog .category-icon {
     display: grid;
+    width: 46px; height: 46px;
+    flex: 0 0 46px;
+    place-items: center;
+    border-radius: 50%;
+    font-size: 1.3rem;
+    color: #fff;
+    background: linear-gradient(135deg, #ff8bbb, #8e4d63);
+    box-shadow: 0 6px 14px rgba(142, 77, 99, 0.3);
 }
+.services-dialog .category-title {
+    margin: 0;
+    color: #4a2632;
+    font-family: "Inter", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 1.2;
+}
+.services-dialog .category-header::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, #ffb2c2, transparent);
+}
+
+/* ---- Service rows (menu-style dotted leaders) ---- */
+.services-dialog .service-list { display: grid; gap: 4px; }
 
 .services-dialog .service-item {
-    display: grid;
-    min-height: 64px;
-    padding: 12px 0;
-    align-items: center;
-    grid-template-columns: minmax(0, 1fr) auto;
-    gap: 12px;
-    border-bottom: 1px solid #e5b8c2;
-    color: #8e4d63;
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    padding: 8px 10px;
+    border-radius: 10px;
+    color: #76505c;
     font-family: "Inter", sans-serif;
-    font-size: 1.125rem;
+    font-size: 1.05rem;
     line-height: 1.45;
+    transition: background-color 0.25s ease;
 }
-
-.services-dialog .service-name,
-.services-dialog .service-price {
+.services-dialog .service-item:hover {
+    background: rgba(255, 139, 187, 0.14);
+}
+.services-dialog .service-name {
     min-width: 0;
+    color: #4a2632;
+    transition: color 0.25s ease;
+}
+.services-dialog .service-item:hover .service-name { color: #e52c36; }
+
+/* the dotted line between name and price */
+.services-dialog .service-dots {
+    flex: 1 1 auto;
+    min-width: 16px;
+    border-bottom: 2px dotted rgba(142, 77, 99, 0.4);
+    transform: translateY(-0.35em);
 }
 
+/* gradient price pill */
 .services-dialog .service-price {
+    flex: 0 0 auto;
+    padding: 4px 14px;
+    border-radius: 20px;
+    white-space: nowrap;
+    color: #fff;
     font-weight: 700;
-    text-align: right;
+    font-size: 0.92rem;
+    background: linear-gradient(135deg, #e52c36, #8e4d63);
+    box-shadow: 0 4px 10px rgba(229, 44, 54, 0.3);
 }
 
+/* ---- Modal footer ---- */
+.services-dialog .modal-footer {
+    margin-top: 40px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(255, 178, 194, 0.5);
+    text-align: center;
+}
+.services-dialog .modal-footer p {
+    margin: 0 0 16px;
+    color: #8e4d63;
+    font-style: italic;
+    font-size: 0.9rem;
+}
+.services-dialog .modal-cta {
+    display: inline-flex;
+    min-height: 48px;
+    padding: 12px 32px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 28px;
+    color: #fff;
+    text-decoration: none;
+    font-family: "Karma", serif;
+    font-size: 1.05rem;
+    font-weight: 600;
+    background: linear-gradient(135deg, #e52c36, #8e4d63);
+    box-shadow: 0 6px 18px rgba(229, 44, 54, 0.4);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.services-dialog .modal-cta:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(229, 44, 54, 0.5);
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
 @media (max-width: 900px) {
-    .services-dialog .modal-card {
-        padding: 48px 24px 24px;
-        background: #fcf7f2;
-    }
-
-    .services-dialog .modal-grid {
-        gap: 32px;
-    }
-
-    .services-dialog .section-title {
-        font-size: 1.625rem;
-    }
-
-    .services-dialog .service-item {
-        min-height: 52px;
-        font-size: 0.9375rem;
-    }
+    .services-dialog .modal-card { padding: 48px 28px 28px; }
+    .services-dialog .modal-grid { gap: 32px; }
+    .services-dialog .category-title { font-size: 1.3rem; }
+    .services-dialog .service-item { font-size: 0.95rem; }
 }
 
 @media (max-width: 600px) {
-    .services-dialog[open] {
-        padding: 40px 24px;
-        align-items: flex-start;
-    }
-
-    .services-dialog .modal-card {
-        padding: 48px 20px 20px;
-    }
-
-    .services-dialog .close-btn {
-        top: 10px;
-        right: 14px;
-    }
-
-    .services-dialog .modal-grid {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 32px;
-    }
-
-    .services-dialog .section-title {
-        margin-bottom: 12px;
-        font-size: 1.625rem;
-    }
-
-    .services-dialog .service-item {
-        min-height: 44px;
-        padding: 9px 0;
-        font-size: 0.9375rem;
-    }
-
-    .services-dialog .service-price {
-        font-size: 0.875rem;
-    }
+    .services-dialog[open] { padding: 24px 14px; align-items: flex-start; }
+    .services-dialog .modal-card { padding: 44px 18px 22px; border-radius: 22px; }
+    .services-dialog .modal-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+    .services-dialog .service-price { font-size: 0.85rem; padding: 3px 10px; }
+    .services-dialog .modal-brand { font-size: 2rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .services-dialog .close-btn {
-        transition: none;
-    }
+    .services-dialog .modal-card { animation: none; }
+    .services-dialog .close-btn,
+    .services-dialog .modal-cta,
+    .services-dialog .service-item { transition: none; }
 }
