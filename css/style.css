@@ -10,7 +10,19 @@ body.site-page {
     min-width: 320px;
     margin: 0;
     color: var(--color-ink);
-    background: var(--color-pink-light);
+    
+    /* --- NEW CONTINUOUS BACKGROUND --- */
+    /* A soft, flowing gradient from light pink to white and back to soft blush */
+    background: linear-gradient(
+        180deg, 
+        #fff5f7 0%,   /* Very light pink at the top */
+        #ffffff 30%,  /* Pure white for the hero */
+        #fff0f3 60%,  /* Soft blush for services */
+        #fdf2f5 85%,  /* Slightly deeper blush for team */
+        #ffffff 100%  /* White at the bottom */
+    );
+    background-attachment: fixed; /* Keeps the gradient smooth while scrolling */
+    
     font-family: "Karma", serif;
     -webkit-font-smoothing: antialiased;
 }
@@ -289,4 +301,38 @@ body.site-page {
         scroll-behavior: auto !important;
         transition-duration: 0.01ms !important;
     }
+}
+
+
+/* ============================================
+   STICKY & SHRINKING NAVBAR FIX
+   ============================================ */
+
+/* 1. Make the navbar stick to the top */
+.site-page .navbar {
+    position: sticky; /* Keeps it at the top without breaking layout */
+    top: 0;
+    z-index: 1000;    /* Ensures it stays above all other content */
+    transition: all 0.3s ease; /* Makes the shrinking smooth */
+}
+
+/* 2. The "Scrolled" State (Shrinks the navbar) */
+.site-page .navbar.scrolled {
+    min-height: 70px;       /* Shrinks from 145px to 70px */
+    padding-top: 10px;      /* Reduces top padding */
+    padding-bottom: 10px;   /* Reduces bottom padding */
+    background-color: rgba(255, 213, 225, 0.85); /* Slightly transparent pink */
+    backdrop-filter: blur(8px); /* Blurs the content behind it so text is readable */
+    box-shadow: 0 4px 10px rgba(74, 38, 50, 0.1); /* Adds a subtle shadow */
+}
+
+/* 3. Shrink the logo when scrolled so it fits the smaller navbar */
+.site-page .navbar.scrolled .logo-mark {
+    width: 50px;
+    height: 62px;
+}
+
+/* 4. Adjust nav links spacing when scrolled */
+.site-page .navbar.scrolled nav a {
+    min-height: 40px;
 }

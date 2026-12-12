@@ -6,7 +6,7 @@
     <title>WenHeina Skin Care and Wellness Spa</title>
     
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Josefin+Sans:wght@400;500;600;700&family=Karma:wght@400;500;600;700&family=Playfair+Display:wght@400;700&family=Yellowtail&display=swap" rel="stylesheet">
-    
+    <link rel="stylesheet" href="css/services.css">
     <!-- External CSS Files -->
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/home.css">
@@ -130,7 +130,7 @@
             </div>
         </div>
 
-        <a href="services.html" class="btn-link">Discover our other services &rarr;</a>
+        <a href="services.html" class="btn-link" data-open-services>Discover our other services &rarr;</a>
     </section>
 
         
@@ -244,50 +244,153 @@
         </div>
     </footer>
 
-    <dialog class="services-dialog" id="services-dialog" aria-label="Services and pricing">
-        <div class="modal-card">
-            <button class="close-btn" type="button" aria-label="Close services">&times;</button>
-            <div class="modal-grid">
-                <div class="modal-left">
-                    <section class="treatment-section">
-                        <h2 class="section-title">Hair Treatments</h2>
-                        <div class="service-list">
-                            <div class="service-item"><span class="service-name">Haircut (Men &amp; Women)</span><span class="service-price">₱250</span></div>
-                            <div class="service-item"><span class="service-name">Rebond</span><span class="service-price">₱1000 - ₱1500</span></div>
-                            <div class="service-item"><span class="service-name">Two Toned Color</span><span class="service-price">₱2500</span></div>
-                            <div class="service-item"><span class="service-name">Keratin Treatment</span><span class="service-price">₱1000</span></div>
+    <dialog class="services-dialog" id="services-dialog" aria-labelledby="services-title">
+    <div class="modal-card">
+        <!-- Close Button -->
+        <button class="close-btn" type="button" aria-label="Close price list">&times;</button>
+
+        <!-- FANCY HEADER -->
+        <header class="modal-header">
+            <span class="modal-brand">WenHeina</span>
+            <p class="modal-subtitle" id="services-title">Price List &amp; Services</p>
+            <span class="header-line"></span>
+        </header>
+
+        <div class="modal-grid">
+            <!-- LEFT COLUMN -->
+            <div class="modal-left">
+                <!-- Hair Treatments -->
+                <section class="treatment-section">
+                    <div class="category-header">
+                        <span class="category-icon">💇‍♀️</span>
+                        <h2 class="category-title">Hair Treatments</h2>
+                    </div>
+                    <div class="service-list">
+                        <div class="service-item">
+                            <span class="service-name">Haircut (Men &amp; Women)</span>
+                            <span class="service-dots"></span>
+                            <span class="service-price">₱250</span>
                         </div>
-                    </section>
-                    <section class="treatment-section">
-                        <h2 class="section-title">Nails Treatments</h2>
-                        <div class="service-list">
-                            <div class="service-item"><span class="service-name">Manicure</span><span class="service-price">₱120</span></div>
-                            <div class="service-item"><span class="service-name">Pedicure</span><span class="service-price">₱150</span></div>
-                            <div class="service-item"><span class="service-name">Manicure Pedicure with Foot Spa</span><span class="service-price">₱400</span></div>
-                            <div class="service-item"><span class="service-name">Gel Polish</span><span class="service-price">₱300</span></div>
+                        <div class="service-item">
+                            <span class="service-name">Rebond</span>
+                            <span class="service-dots"></span>
+                            <span class="service-price">₱1000 – ₱1500</span>
                         </div>
-                    </section>
-                </div>
-                <div class="modal-right">
-                    <section class="treatment-section">
-                        <h2 class="section-title">Face &amp; Body Treatments</h2>
-                        <div class="service-list">
-                            <div class="service-item"><span class="service-name">Basic Facial</span><span class="service-price">₱350</span></div>
-                            <div class="service-item"><span class="service-name">Diamond Peel</span><span class="service-price">₱400</span></div>
-                            <div class="service-item"><span class="service-name">Photo Dynamic Therapy</span><span class="service-price">₱500</span></div>
-                            <div class="service-item"><span class="service-name">Carbon Laser</span><span class="service-price">₱1000</span></div>
-                            <div class="service-item"><span class="service-name">Under Arm Wax</span><span class="service-price">₱200</span></div>
-                            <div class="service-item"><span class="service-name">Brazilian Wax</span><span class="service-price">₱600</span></div>
-                            <div class="service-item"><span class="service-name">Whole Body Scrub</span><span class="service-price">₱800</span></div>
-                            <div class="service-item"><span class="service-name">Leg Wax</span><span class="service-price">₱350</span></div>
-                            <div class="service-item"><span class="service-name">Warts Removal</span><span class="service-price">Starts at ₱1000</span></div>
-                            <div class="service-item"><span class="service-name">Eyelashes Trim</span><span class="service-price">₱350</span></div>
+                        <div class="service-item">
+                            <span class="service-name">Two Toned Color</span>
+                            <span class="service-dots"></span>
+                            <span class="service-price">₱2500</span>
                         </div>
-                    </section>
-                </div>
+                        <div class="service-item">
+                            <span class="service-name">Keratin Treatment</span>
+                            <span class="service-dots"></span>
+                            <span class="service-price">₱1000</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Nails Treatments -->
+                <section class="treatment-section">
+                    <div class="category-header">
+                        <span class="category-icon">💅</span>
+                        <h2 class="category-title">Nails Treatments</h2>
+                    </div>
+                    <div class="service-list">
+                        <div class="service-item">
+                            <span class="service-name">Manicure</span>
+                            <span class="service-dots"></span>
+                            <span class="service-price">₱120</span>
+                        </div>
+                        <div class="service-item">
+                            <span class="service-name">Pedicure</span>
+                            <span class="service-dots"></span>
+                            <span class="service-price">₱150</span>
+                        </div>
+                        <div class="service-item">
+                            <span class="service-name">Manicure Pedicure with Foot Spa</span>
+                            <span class="service-dots"></span>
+                            <span class="service-price">₱400</span>
+                        </div>
+                        <div class="service-item">
+                            <span class="service-name">Gel Polish</span>
+                            <span class="service-dots"></span>
+                            <span class="service-price">₱300</span>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- RIGHT COLUMN -->
+            <div class="modal-right">
+                <!-- Face & Body Treatments -->
+                <section class="treatment-section">
+                    <div class="category-header">
+                        <span class="category-icon">✨</span>
+                        <h2 class="category-title">Face &amp; Body Treatments</h2>
+                    </div>
+                    <div class="service-list">
+                        <div class="service-item">
+                            <span class="service-name">Basic Facial</span>
+                            <span class="service-dots"></span>
+                            <span class="service-price">₱350</span>
+                        </div>
+                        <div class="service-item">
+                            <span class="service-name">Diamond Peel</span>
+                            <span class="service-dots"></span>
+                            <span class="service-price">₱400</span>
+                        </div>
+                        <div class="service-item">
+                            <span class="service-name">Photo Dynamic Therapy</span>
+                            <span class="service-dots"></span>
+                            <span class="service-price">₱500</span>
+                        </div>
+                        <div class="service-item">
+                            <span class="service-name">Carbon Laser</span>
+                            <span class="service-dots"></span>
+                            <span class="service-price">₱1000</span>
+                        </div>
+                        <div class="service-item">
+                            <span class="service-name">Under Arm Wax</span>
+                            <span class="service-dots"></span>
+                            <span class="service-price">₱200</span>
+                        </div>
+                        <div class="service-item">
+                            <span class="service-name">Brazilian Wax</span>
+                            <span class="service-dots"></span>
+                            <span class="service-price">₱600</span>
+                        </div>
+                        <div class="service-item">
+                            <span class="service-name">Whole Body Scrub</span>
+                            <span class="service-dots"></span>
+                            <span class="service-price">₱800</span>
+                        </div>
+                        <div class="service-item">
+                            <span class="service-name">Leg Wax</span>
+                            <span class="service-dots"></span>
+                            <span class="service-price">₱350</span>
+                        </div>
+                        <div class="service-item">
+                            <span class="service-name">Warts Removal</span>
+                            <span class="service-dots"></span>
+                            <span class="service-price">Starts at ₱1000</span>
+                        </div>
+                        <div class="service-item">
+                            <span class="service-name">Eyelashes Trim</span>
+                            <span class="service-dots"></span>
+                            <span class="service-price">₱350</span>
+                        </div>
+                    </div>
+                </section>
             </div>
         </div>
-    </dialog>
+
+        <!-- FANCY FOOTER -->
+        <footer class="modal-footer">
+            <p>Prices may vary depending on hair length &amp; condition.</p>
+            <a href="contacts.html" class="modal-cta">Book an Appointment</a>
+        </footer>
+    </div>
+</dialog>
     <script src="js/main.js"></script>
     <script src="js/modal.js" defer></script>
 </body>
