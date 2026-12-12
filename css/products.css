@@ -71,7 +71,7 @@
     justify-content: center;
     border-radius: 26px;
     color: #fff;
-    background: #8e4d63;
+    background: linear-gradient(135deg, #e52c36 0%, #c41e2a 100%);
     font-size: 1rem;
     text-decoration: none;
     transition: background-color 160ms ease, transform 160ms ease;
@@ -79,7 +79,7 @@
 
 .products-page .btn:hover {
     transform: translateY(-1px);
-    background: var(--color-burgundy);
+    background: linear-gradient(135deg, #ff3d47 0%, #e52c36 100%);
 }
 
 .products-page .btn:focus-visible {

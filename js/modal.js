@@ -1,6 +1,10 @@
 const servicesDialog = document.querySelector("#services-dialog");
-const openServicesLink = document.querySelector("[data-open-services]");
-const closeServicesButton = servicesDialog.querySelector(".close-btn");
+const openServicesLinks = document.querySelectorAll("[data-open-services]");
+const closeServicesButton = servicesDialog?.querySelector(".close-btn");
+
+if (!servicesDialog) {
+    throw new Error("Services dialog markup is missing.");
+}
 
 function openServicesDialog() {
     if (!servicesDialog.open) {
@@ -12,14 +16,18 @@ function openServicesDialog() {
     }
 }
 
-openServicesLink.addEventListener("click", (event) => {
-    event.preventDefault();
-    openServicesDialog();
+openServicesLinks.forEach((link) => {
+    link.addEventListener("click", (event) => {
+        event.preventDefault();
+        openServicesDialog();
+    });
 });
 
-closeServicesButton.addEventListener("click", () => {
-    servicesDialog.close();
-});
+if (closeServicesButton) {
+    closeServicesButton.addEventListener("click", () => {
+        servicesDialog.close();
+    });
+}
 
 document.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && servicesDialog.open) {
