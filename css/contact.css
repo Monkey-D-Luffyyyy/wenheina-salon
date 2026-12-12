@@ -30,6 +30,22 @@
     line-height: 1.45;
 }
 
+.contact-book {
+    display: inline-flex;
+    min-width: 180px;
+    min-height: 56px;
+    margin-top: 24px;
+    padding: 14px 28px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 28px;
+    color: #fff;
+    background: #8e4d63;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+}
+
 .contact-card {
     width: min(calc(100% - 48px), 1051px);
     margin: 0 auto 48px;

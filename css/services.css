@@ -1,3 +1,127 @@
+.services-page {
+    background: #f8e0e8;
+}
+
+.services-page .services-hero {
+    padding: 72px 24px;
+    text-align: center;
+    background: linear-gradient(135deg, #fff6f8 0%, #f5d4de 100%);
+}
+
+.services-page .services-kicker {
+    margin: 0 0 8px;
+    color: #8e4d63;
+    font-family: "Inter", sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+.services-page .services-hero h1 {
+    margin: 0 0 12px;
+    color: #4a2632;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(2.25rem, 5vw, 4rem);
+}
+
+.services-page .services-hero > p:not(.services-kicker) {
+    margin: 0 auto 24px;
+    color: #76505c;
+    font-size: 1.1rem;
+}
+
+.services-page .services-book {
+    display: inline-flex;
+    min-width: 220px;
+    min-height: 56px;
+    padding: 14px 28px;
+    align-items: center;
+    justify-content: center;
+    border-radius: 28px;
+    color: #fff;
+    background: #8e4d63;
+    font-family: "Inter", sans-serif;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.services-page .services-menu {
+    display: grid;
+    width: min(calc(100% - 48px), 1164px);
+    margin: 48px auto;
+    padding: 48px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 72px;
+    border-radius: 24px;
+    background: #fffaf8;
+    box-shadow: 0 12px 32px rgba(74, 38, 50, 0.1);
+}
+
+.services-page .treatment-section + .treatment-section {
+    margin-top: 32px;
+}
+
+.services-page .section-title {
+    margin: 0 0 12px;
+    color: #4a2632;
+    font-family: "Inter", sans-serif;
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+.services-page .service-list {
+    display: grid;
+}
+
+.services-page .service-item {
+    display: grid;
+    min-height: 64px;
+    padding: 12px 0;
+    align-items: center;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 12px;
+    border-bottom: 1px solid #e5b8c2;
+    color: #8e4d63;
+    font-family: "Inter", sans-serif;
+    font-size: 1.125rem;
+}
+
+.services-page .service-price {
+    font-weight: 700;
+    text-align: right;
+}
+
+@media (max-width: 900px) {
+    .services-page .services-menu {
+        padding: 36px 24px;
+        gap: 32px;
+    }
+
+    .services-page .section-title {
+        font-size: 1.625rem;
+    }
+}
+
+@media (max-width: 600px) {
+    .services-page .services-hero {
+        padding: 48px 24px;
+    }
+
+    .services-page .services-menu {
+        width: calc(100% - 32px);
+        margin: 32px auto;
+        padding: 28px 20px;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 32px;
+    }
+
+    .services-page .service-item {
+        min-height: 52px;
+        font-size: 0.95rem;
+    }
+}
+
 .services-dialog:not([open]) {
     display: none;
 }

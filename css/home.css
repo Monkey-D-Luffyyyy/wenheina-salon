@@ -95,8 +95,9 @@
 .home-page .btn,
 .home-page .btn-link {
     display: inline-flex;
-    min-height: 48px;
-    padding: 12px 24px;
+    min-width: 180px;
+    min-height: 56px;
+    padding: 14px 28px;
     align-items: center;
     justify-content: center;
     border: 0;
@@ -123,8 +124,8 @@
 
 .home-page .services {
     padding: 52px clamp(24px, 5vw, 72px);
-    background: #fff0f2;
-    background-image: url("../images/services-pattern.png");
+    background: linear-gradient(135deg, #fff6f8 0%, #f8e0e8 100%);
+    background-image: none;
     background-position: center;
     background-size: cover;
 }
@@ -231,7 +232,7 @@
 .home-page .our-work,
 .home-page .about-us {
     padding: 48px clamp(24px, 5vw, 72px);
-    background: #fff;
+    background: #fff8f6;
 }
 
 .home-page .work-grid {
@@ -257,7 +258,7 @@
 }
 
 .home-page .about-us {
-    background: #fff0f2;
+    background: linear-gradient(135deg, #fff6f8 0%, #f6dde5 100%);
 }
 
 .home-page .about-content {
