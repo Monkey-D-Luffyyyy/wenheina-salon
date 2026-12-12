@@ -1,13 +1,13 @@
+
+// Select the navbar
 const navbar = document.querySelector(".navbar");
 
-function handleScroll() {
+// Listen for the scroll event
+window.addEventListener("scroll", () => {
+    // If user scrolls down more than 50 pixels...
     if (window.scrollY > 50) {
-        navbar.classList.add("scrolled");
+        navbar.classList.add("scrolled"); // ...shrink the navbar
     } else {
-        navbar.classList.remove("scrolled");
+        navbar.classList.remove("scrolled"); // ...otherwise, make it big again
     }
-}
-
-window.addEventListener("scroll", handleScroll);
-
-handleScroll();
+});
